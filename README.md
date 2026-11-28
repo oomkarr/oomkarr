@@ -10,7 +10,7 @@ My résumé is now streaming. Pick a profile, play the trailer, open any role's 
 
 ### About me
 
-Financial-services professional at Nationwide Building Society, where I was chosen as my team's AI Champion and built a Microsoft Copilot tool that 25+ colleagues use. Before that I led a team of 10 wealth advisors at Motilal Oswal in Mumbai. MSc Financial & Investment Analysis (Merit) and CFA Level I candidate.
+Financial-services professional at Nationwide Building Society, where I was chosen as my team's AI Champion and built a Microsoft Copilot tool that 25+ colleagues use. Before that I led a team of 10 wealth advisors at Motilal Oswal in Mumbai. MSc Financial & Investment Analysis (Merit) and CFA Level I candidate (2023).
 
 ### Connect
 
